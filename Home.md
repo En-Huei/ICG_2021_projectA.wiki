@@ -32,3 +32,8 @@
 ## 4月14日前以Github繳交文字報告、程式碼
 ### 事件:
 * 將資料夾內的Scene更改名子後Unity居然開始Re-import，當下跟以前的project內的架構雖然還在，但資料卻有些消失了。
+
+
+## 4月10日
+嘗試用create new branch and clone from EH's project
+add parking lot and boundary to the main scene and push to GitHub successfully
