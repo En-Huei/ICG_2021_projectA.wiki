@@ -3,19 +3,19 @@
 > En Huei Wu/
 > Chia Pei Hsu/
 > Stanley Shih
-## 工作重點:
+## 一、工作重點:
 * 車庫環境(使用圖檔資源建置障礙物、方格)
 * 車與環境的碰撞偵測與顯示
 * 文字報告部分要提供主要程式的截圖跟分工表
 * 10%加分部分──顯示輔助箭頭及圖樣變色、停車的計時跟計分、立體停車層轉換、烏賊車效果
-## 分工表：
+## 二、分工表：
 * 設計概念：En Huei Wu/ Chia Pei Hsu/ Stanley Shih
 * 功能界定：En Huei Wu/ Chia Pei Hsu
 * 場域設計：Chia Pei Hsu
 * 程式設計：En Huei Wu/ Chia Pei Hsu
 * 測試修正：Stanley Shih
 * 加分部分：En Huei Wu/ Chia Pei Hsu/ Stanley Shih  
-## 施工流程:
+## 三、施工流程:
 ### 場設:
 * 鋪地磚、加設邊界碰撞(不加RigidBody,只加Collider,讓車碰到時直接原地停下)，兩者大小相同；
 ### 車體:(code: CarEntity)
@@ -33,7 +33,7 @@
 * 碰撞扣分附在車體上，初始分數設為100，每次撞到東西會扣12分並印出目前分數，低於70分會印出嘲笑的文字；(code: CarEntity)
 * 不同樓層的轉換，以觸碰角錐作為轉換依據，製作兩個相似的場地，將車鏡一併移過去；(code: CheckPoint)
 * 烏賊車與殘影，隨著換幀同時創生新的暗色系車輛與煙霧照片；(code: CarEntity)
-## 心得：
+## 四、心得：
 > En Huei Wu/
 > Chia Pei Hsu/
 > Stanley Shih
@@ -43,9 +43,9 @@
 * 目前實際上車輛都有倒車雷達或鏡頭，可以發出聲音示警或將倒車影像放大，將可在後續增加，可使擬真程度增高。
 * 為使專題有遊戲效果，增加計分功能與顯示，將可刺激使用者的意願。
 
-## 工作日誌：
-## 4月8日demo
-## 4月14日前以Github繳交文字報告、程式碼
+## 五、工作日誌：
+### 4月8日demo
+### 4月14日前以Github繳交文字報告、程式碼
 ### 事件:
 * 將資料夾內的Scene更改名子後Unity居然開始Re-import，當下跟以前的project內的架構雖然還在，但資料卻有些消失了。
 * 4月10日
